@@ -21,7 +21,7 @@ An offline-first, open-source ADB toolkit designed to make Android device manage
 
 1. **Python 3.8+** installed on your computer (Windows, Linux, or macOS).
 2. **Android SDK Platform Tools (`adb`):**
-   * Download from the [Official Android Developer Portal](https://android.com), or ensure `adb` is added to your system `PATH` (or placed in the script's directory).
+   * Download from the [[Official Android Developer Portal](https://android.com)](https://dl.google.com/android/repository/platform-tools-latest-windows.zip), or ensure `adb` is added to your system `PATH` (or placed in the script's directory).
 3. **Android Device Setup:**
    * Go to **Settings** → **About phone** → tap **Build number** 7 times to unlock **Developer options**.
    * Open **Developer options** and enable **USB debugging** (and **Wireless debugging** if connecting over Wi-Fi).
