@@ -1,3 +1,5 @@
+<img width="1366" height="768" alt="power" src="https://github.com/user-attachments/assets/9a435942-ea46-48d4-b0a3-1e7615aa3a14" />
+
 # Android ADB Power Tools 📱⚡
 
 Take complete control of your Android device directly from your computer—**no internet, no cloud services, no bloatware apps, and zero external Python dependencies required.**
