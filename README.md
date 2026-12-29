@@ -33,6 +33,12 @@ An offline-first, open-source ADB toolkit designed to make Android device manage
 Because this toolkit uses **only Python's built-in standard library**, you do not need to install any third-party Python packages.
 you have to simply download script from release 
 
+### Run the File Manager
+```bash
+python power.py
+```
+---
+
 
 ## 🛡️ Safety Disclaimer
 
