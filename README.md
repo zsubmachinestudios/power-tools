@@ -31,36 +31,8 @@ An offline-first, open-source ADB toolkit designed to make Android device manage
 ## 🚀 Quick Start & Installation
 
 Because this toolkit uses **only Python's built-in standard library**, you do not need to install any third-party Python packages.
+you have to simply download script from release 
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com
-cd android-adb-power-tools
-```
-
-### 2. Run the Toolkit
-```bash
-python main.py
-```
-*(Replace `main.py` with your entry script filename if different.)*
-
----
-
-## 📡 Connecting Your Device Wirelessly (Android 11+)
-
-1. Connect your phone and PC to the **same Wi-Fi network**.
-2. On your Android device, go to **Settings** → **Developer options** → **Wireless debugging** and turn it **On**.
-3. Tap **Pair device with pairing code** to view your IP address, pairing port, and 6-digit code.
-4. Use the toolkit's Wireless Connect menu (or pair via terminal):
-
-```bash
-adb pair <IP_ADDRESS>:<PAIRING_PORT>
-adb connect <IP_ADDRESS>:<PORT>
-```
-
-Once connected, you can unplug your USB cable and manage your device completely wirelessly.
-
----
 
 ## 🛡️ Safety Disclaimer
 
